@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gowthamraj-portfolio-theta.vercel.app/sitemap.xml
